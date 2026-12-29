@@ -1,5 +1,7 @@
 # zestify-fee-calc
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-zestifym1771-sketch-zestify-fee-calc-d1518efb/badge.svg)](https://www.tensorblock.co/mcp/servers/github-zestifym1771-sketch-zestify-fee-calc-d1518efb)
+
 Zero-dependency CLI & MCP server for calculating payment processor fees and reverse-charge gross-up amounts (`Stripe`, `PayPal`, `Square`, `Shopify`, `Etsy`, `Upwork`).
 
 Want all **200+ free browser calculators (seller fees, payment gateways, freelance rates, and margin tools)**? Visit **[Zestify Tools](https://zestify7.online/)** or the **[Stripe Fee Calculator](https://zestify7.online/stripe-fee-calculator/)**.
